@@ -73,6 +73,7 @@ The mock tests exercise command registration, settings, permission-token lookup,
 
 - Extension: Safelight 3.2.12 or later.
 - Native Runner: Linux/POSIX source build; Windows and macOS binaries are not included.
+- Windows and macOS: Native binaries are not included. Support for these platforms has not yet been tested or verified !
 
 ## License
 
