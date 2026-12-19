@@ -1,0 +1,9 @@
+{
+  "name": "osp-rclip-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "make && node tests/bridge-mock-test.mjs && node tests/bridge-settings-mock-test.mjs && bash tests/runner-smoke-test.sh"
+  }
+}

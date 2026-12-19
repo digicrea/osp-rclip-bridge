@@ -1,0 +1,18 @@
+{
+  "id": "osp.rclip-bridge",
+  "name": "OSP RClip Bridge",
+  "version": "1.0.0",
+  "description": "A local native bridge between Safelight and RClip semantic photo search.",
+  "author": "Marc (digicrea)",
+  "main": "index.js",
+  "categories": ["Workflow"],
+  "keywords": ["RClip", "semantic search", "native tools", "local", "bridge"],
+  "license": "MIT",
+  "homepage": "https://github.com/digicrea/osp-rclip-bridge",
+  "repository": "https://github.com/digicrea/osp-rclip-bridge",
+  "worksWith": ["digicrea/osp-rclip-search"],
+  "minAppVersion": "3.2.12",
+  "permissions": {
+    "programs": true
+  }
+}
